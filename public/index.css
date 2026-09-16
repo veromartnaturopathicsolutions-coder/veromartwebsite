@@ -1,0 +1,14 @@
+/* Base styles for Veromart Naturopathic Clinic.
+   Tailwind is loaded from the CDN (see index.html); this file only holds
+   small global defaults that Tailwind utility classes do not cover.
+   Living in /public so it is served as /index.css in dev and copied into
+   the build output root by Vite. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
